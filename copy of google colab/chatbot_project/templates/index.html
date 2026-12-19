@@ -1,0 +1,37 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChatBot - Gemini Assistant</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <div class="app-title">
+        <div class="app-icon">AI</div>
+        <div>
+          <h1>ChatBot</h1>
+          <p>Gemini powered college assistant</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="newChatBtn" class="btn btn-outline">New Chat</button>
+        <button id="clearChatBtn" class="btn btn-outline">Clear Chat</button>
+      </div>
+    </header>
+
+    <main class="chat-body" id="chatBody">
+      <div id="messages"></div>
+    </main>
+
+    <form class="input-bar" id="chatForm">
+      <input id="userInput" type="text" placeholder="Type your message..." autocomplete="off" />
+      <button type="submit" id="sendBtn" class="send-btn">Send</button>
+    </form>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
